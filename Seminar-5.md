@@ -12,3 +12,29 @@ Daca aveti intrebari ma puteti contacta fie ca raspuns la ceasta postare, fie in
 
 O zi frumoasa,
 Asist. drd. Alexandru DITA
+
+## Exercitiu Grupa 1015, ora 10:30-11:50: 
+Se da urmatoarea structura: 
+
+struct Student{
+
+	int cod; //cheie relativa 
+
+	char nume[30];
+
+	char an_studiu;//valori posibile: I, II, III
+
+	float note[10];
+
+};
+
+Cerinte:  
+
+1. Sa se scrie un subprogram care sa asigure crearea unui fisier binar relativ, cu informatii preluate de la tastatura. Cheia relativa a fisierului este data de atributul cod. Pozitia in fisier este introdusa de catre utilizator.
+
+2. Sa se implementez o functie care calculeaza amplitudinea(diferenta dintre max si min) mediilor studentilor dintr-un an de studiu specificat de la tastatura. Studentii sunt preluati din fisierul creat anterior. Rezultatul este scris intr-un fisier text astfel: prima linie numele si notele studentului cu media cea mai mare, a doua linia numele si notele studentului cu media cea mai mica, a treia linie amplitudinea celor doua medii.  
+
+Conditii minime pentru evaluarea:
+- sa nu existe erori de compilare;
+- toate metodele implementate sunt testate in aceeasi functie main;
+- toate cerintele sunt rezolvate intr-un singur fisier cpp/c;
