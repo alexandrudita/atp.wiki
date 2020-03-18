@@ -38,3 +38,29 @@ Conditii minime pentru evaluarea:
 - sa nu existe erori de compilare;
 - toate metodele implementate sunt testate in aceeasi functie main;
 - toate cerintele sunt rezolvate intr-un singur fisier cpp/c;
+
+## Exercitiu laborator Seminar 5 - Grupa 1014, ora 12:00-13:20:
+Se da urmatoarea structura: 
+
+struct Curier{
+
+	int cod;//cheie relativa
+
+	char nume[30];
+
+	char tip_vechicul;//valori posibile: B, M, S unde B-bicicleta, M-masina, S-scuter 
+
+	float valoare_fara_tva[10];
+
+};
+
+Cerinte:  
+
+1. Sa se scrie un subprogram care sa asigure crearea unui fisier binar relativ, cu informatii preluate de la tastatura. Cheia relativa a fisierului este data de atributul cod. Pozitia in fisier este introdusa de catre utilizator.
+
+2. Sa se implementez o functie care determina valoare totala cu tva pentru fiecare tip de vehicul in partea, precum si valoarea medie incasata cu tva de catre toti curierii din fisierul anterior. Valoarea TVA-ului este considerata 16% din valoarea totala a fiecarui curier. Rezultatele obtinute sunt scrise intr-un fisier text astfel: prima linie valoarea totala cu tva pentru tipul B, a doua linie valoarea totala cu tva pentru tipul M, a treia linie valoarea totala cu tva pentru tipul S si a patra linie valoarea medie incasata de catre toti curieri cu tva.    
+
+Conditii minime pentru evaluarea:
+- sa nu existe erori de compilare;
+- toate metodele implementate sunt testate in aceeasi functie main;
+- toate cerintele sunt rezolvate intr-un singur fisier cpp/c;
